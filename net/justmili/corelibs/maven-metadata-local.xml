@@ -3,7 +3,7 @@
   <groupId>net.justmili</groupId>
   <artifactId>corelibs</artifactId>
   <versioning>
-    <release>0.3.48b+mc1.20.1-Fabric</release>
+    <release>0.3.49b+mc1.20.1-Fabric</release>
     <versions>
       <version>0.0.1a+mc1.20.1-Fabric</version>
       <version>0.0.1a+mc1.20.1-Forge</version>
@@ -22,7 +22,8 @@
       <version>0.3.45b+mc1.20.1-Fabric</version>
       <version>0.3.47b+mc1.20.1-Fabric</version>
       <version>0.3.48b+mc1.20.1-Fabric</version>
+      <version>0.3.49b+mc1.20.1-Fabric</version>
     </versions>
-    <lastUpdated>20261218005829</lastUpdated>
+    <lastUpdated>20261218010431</lastUpdated>
   </versioning>
 </metadata>
