@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Sat Dec 26 00:53:13 CET 2026
+corelibs-1.0.11b-mc1.20.1-fabric.jar>=
+corelibs-1.0.11b-mc1.20.1-fabric.pom>=
